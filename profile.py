@@ -9,7 +9,7 @@ projects = [
  ("sshpass-win","sshpass-win","Rust · Windows","为 Windows 原生 SSH 工具提供 sshpass 兼容支持，无需 MSYS 或 Cygwin。","Native sshpass compatibility for Windows without MSYS or Cygwin."),
  ("KST-WF3000A_immortalwrt_25.12","ImmortalWrt · WF3000A","Linux · Shell · GitHub Actions","为 KST WF3000A 补充设备支持，从源码自动构建精简固件。","Device support and automated builds of minimal firmware for the KST WF3000A."),
  ("SafetyHelmet","SafetyHelmet","Python · YOLOv8 · Streamlit","用目标检测识别工地人员是否佩戴安全帽，在网页中展示检测结果。","A web interface for checking hard-hat use on construction sites with object detection."),
- ("h265_compress_gpu","H.265 GPU","Python · FFmpeg · NVENC","批量压缩视频，跳过已处理文件，保留字幕等配套文件。","Batch video compression that skips completed files and preserves subtitles and sidecar files.")
+ ("ponwrt-ung00a","PonWrt · UNG00A","GPON · Airoha AN7581 · GitHub Actions","基于 PonWrt 为 Unionman UNG00A 光猫构建固件，改进 IPv6 PPPoE 硬件流卸载。","PonWrt firmware for the Unionman UNG00A GPON terminal with improved IPv6 PPPoE hardware offloading.")
 ]
 def fetch(page):
     req = urllib.request.Request(f"https://api.github.com/users/{user}/repos?type=owner&per_page=100&page={page}",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})

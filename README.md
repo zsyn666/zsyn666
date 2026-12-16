@@ -45,9 +45,9 @@
 <p>用目标检测识别工地人员是否佩戴安全帽，在网页中展示检测结果。</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zsyn666/h265_compress_gpu"><b>H.265 GPU</b></a> · ⭐ 1<br>
-<sub>Python · FFmpeg · NVENC</sub>
-<p>批量压缩视频，跳过已处理文件，保留字幕等配套文件。</p>
+<a href="https://github.com/zsyn666/ponwrt-ung00a"><b>PonWrt · UNG00A</b></a> · ⭐ 3<br>
+<sub>GPON · Airoha AN7581 · GitHub Actions</sub>
+<p>基于 PonWrt 为 Unionman UNG00A 光猫构建固件，改进 IPv6 PPPoE 硬件流卸载。</p>
 </td>
 </tr>
 </table>

@@ -45,9 +45,9 @@ I build tools for problems I run into, from packaging a Chinese-language termina
 <p>A web interface for checking hard-hat use on construction sites with object detection.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zsyn666/h265_compress_gpu"><b>H.265 GPU</b></a> · ⭐ 1<br>
-<sub>Python · FFmpeg · NVENC</sub>
-<p>Batch video compression that skips completed files and preserves subtitles and sidecar files.</p>
+<a href="https://github.com/zsyn666/ponwrt-ung00a"><b>PonWrt · UNG00A</b></a> · ⭐ 3<br>
+<sub>GPON · Airoha AN7581 · GitHub Actions</sub>
+<p>PonWrt firmware for the Unionman UNG00A GPON terminal with improved IPv6 PPPoE hardware offloading.</p>
 </td>
 </tr>
 </table>
