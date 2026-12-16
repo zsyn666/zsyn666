@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" role="img" aria-label="zsyn666 — Developer tools, firmware and AI">
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081429"/><stop offset="1" stop-color="#211b50"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#51e1dc"/><stop offset="1" stop-color="#ac8aff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ebcff" opacity=".19"/></pattern>
+<clipPath id="type"><rect width="435" height="222"><animate attributeName="width" values="0;435;435;0" keyTimes="0;.38;.93;1" dur="10s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect width="960" height="222" rx="18" fill="url(#bg)"/><rect width="960" height="222" rx="18" fill="url(#grid)"/>
+<g font-family="Consolas,monospace"><text x="46" y="54" fill="#63e2d5" font-size="17">$ whoami</text>
+<text x="42" y="131" fill="#f1f6ff" font-weight="bold" font-size="75" letter-spacing="-4">zsyn666</text>
+<rect x="347" y="79" width="8" height="58" fill="#6be8db"><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></rect>
+<text x="46" y="180" fill="#c8d9fa" font-size="19" clip-path="url(#type)">Developer tools / Firmware / AI</text></g>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+<path d='M510 45 C630 136 670 -88 756 45 S890 195 960 45' opacity='.72'/>
+<path d='M510 51 C630 131 670 -81 756 51 S890 192 960 51' opacity='.72'/>
+<path d='M510 57 C630 126 670 -74 756 57 S890 189 960 57' opacity='.72'/>
+<path d='M510 63 C630 121 670 -67 756 63 S890 186 960 63' opacity='.72'/>
+<path d='M510 69 C630 116 670 -60 756 69 S890 183 960 69' opacity='.72'/>
+<path d='M510 75 C630 111 670 -53 756 75 S890 180 960 75' opacity='.72'/>
+<path d='M510 81 C630 106 670 -46 756 81 S890 177 960 81' opacity='.72'/>
+<path d='M510 87 C630 101 670 -39 756 87 S890 174 960 87' opacity='.72'/>
+<path d='M510 93 C630 96 670 -32 756 93 S890 171 960 93' opacity='.72'/>
+<path d='M510 99 C630 91 670 -25 756 99 S890 168 960 99' opacity='.72'/>
+<path d='M510 105 C630 86 670 -18 756 105 S890 165 960 105' opacity='.72'/>
+<path d='M510 111 C630 81 670 -11 756 111 S890 162 960 111' opacity='.72'/>
+<path d='M510 117 C630 76 670 -4 756 117 S890 159 960 117' opacity='.72'/>
+<path d='M510 123 C630 71 670 3 756 123 S890 156 960 123' opacity='.72'/>
+<path d='M510 129 C630 66 670 10 756 129 S890 153 960 129' opacity='.72'/>
+<path d='M510 135 C630 61 670 17 756 135 S890 150 960 135' opacity='.72'/>
+<path d='M510 141 C630 56 670 24 756 141 S890 147 960 141' opacity='.72'/>
+<path d='M510 147 C630 51 670 31 756 147 S890 144 960 147' opacity='.72'/>
+<path d='M510 153 C630 46 670 38 756 153 S890 141 960 153' opacity='.72'/>
+<path d='M510 159 C630 41 670 45 756 159 S890 138 960 159' opacity='.72'/>
+<path d='M510 165 C630 36 670 52 756 165 S890 135 960 165' opacity='.72'/>
+<path d='M510 171 C630 31 670 59 756 171 S890 132 960 171' opacity='.72'/>
+</g></svg>
+
