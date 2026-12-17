@@ -9,7 +9,7 @@
 
 ## 常用技术
 
-![Rust, Python, TypeScript, Next.js, FastAPI, PostgreSQL, Linux, Bash, GitHub Actions](assets/stack.svg)
+![C, C++, Rust, Python, TypeScript, Next.js, FastAPI, PostgreSQL, Linux, Bash, GitHub Actions](assets/stack.svg)
 
 ## 精选项目
 
@@ -50,6 +50,13 @@
 <p>基于 PonWrt 为 Unionman UNG00A 光猫构建固件，改进 IPv6 PPPoE 硬件流卸载。</p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/zsyn666/JiYuTrainer_Next"><b>JiYuTrainer_Next</b></a> · ⭐ 3<br>
+<sub>C · C++ · Windows</sub>
+<p>维护 JiYuTrainer 的 Windows 分支，重新设计主窗口和状态指示，修复组件被占用时的启动问题。</p>
+</td>
+</tr>
 </table>
 
 更多固件 · [360 T7](https://github.com/zsyn666/360T7_immortalwrt_25.12) · [x86-64](https://github.com/zsyn666/X86_immortalwrt_25.12) · [RAX3000H](https://github.com/zsyn666/RAX3000H_immortalwrt_25.12)
@@ -58,7 +65,7 @@
 
 公开项目（不含主页） | 非 Fork | 收到的 Stars | 仓库被 Fork 次数
 :---:|:---:|:---:|:---:
-22 | 10 | 25 | 2
+23 | 11 | 26 | 2
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">

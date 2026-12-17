@@ -9,7 +9,7 @@ I build tools for problems I run into, from packaging a Chinese-language termina
 
 ## Tools I use
 
-![Rust, Python, TypeScript, Next.js, FastAPI, PostgreSQL, Linux, Bash, GitHub Actions](assets/stack.svg)
+![C, C++, Rust, Python, TypeScript, Next.js, FastAPI, PostgreSQL, Linux, Bash, GitHub Actions](assets/stack.svg)
 
 ## Selected projects
 
@@ -50,6 +50,13 @@ I build tools for problems I run into, from packaging a Chinese-language termina
 <p>PonWrt firmware for the Unionman UNG00A GPON terminal with improved IPv6 PPPoE hardware offloading.</p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/zsyn666/JiYuTrainer_Next"><b>JiYuTrainer_Next</b></a> · ⭐ 3<br>
+<sub>C · C++ · Windows</sub>
+<p>A Windows fork of JiYuTrainer with a redesigned main window, color-coded status indicators and a startup fix for components already in use.</p>
+</td>
+</tr>
 </table>
 
 More firmware · [360 T7](https://github.com/zsyn666/360T7_immortalwrt_25.12) · [x86-64](https://github.com/zsyn666/X86_immortalwrt_25.12) · [RAX3000H](https://github.com/zsyn666/RAX3000H_immortalwrt_25.12)
@@ -58,7 +65,7 @@ More firmware · [360 T7](https://github.com/zsyn666/360T7_immortalwrt_25.12) ·
 
 Public repos excluding profile | Non-forks | Stars received | Forks received
 :---:|:---:|:---:|:---:
-22 | 10 | 25 | 2
+23 | 11 | 26 | 2
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
