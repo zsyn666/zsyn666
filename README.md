@@ -65,7 +65,7 @@
 
 公开项目（不含主页） | 非 Fork | 收到的 Stars | 仓库被 Fork 次数
 :---:|:---:|:---:|:---:
-23 | 11 | 26 | 2
+24 | 11 | 26 | 2
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">

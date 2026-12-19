@@ -65,7 +65,7 @@ More firmware · [360 T7](https://github.com/zsyn666/360T7_immortalwrt_25.12) ·
 
 Public repos excluding profile | Non-forks | Stars received | Forks received
 :---:|:---:|:---:|:---:
-23 | 11 | 26 | 2
+24 | 11 | 26 | 2
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
